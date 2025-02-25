@@ -21,6 +21,7 @@ import { AsyncLocalStorage } from "node:async_hooks";
 // Environment variables type definition
 export type Env = {
   OPENAI_API_KEY: string;
+  GATEWAY_BASE_URL: string;
   Chat: AgentNamespace<Chat>;
 };
 

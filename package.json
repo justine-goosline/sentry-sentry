@@ -4,7 +4,7 @@
   "description": "",
   "type": "module",
   "scripts": {
-    "start": "vite dev",
+    "dev": "vite dev",
     "deploy": "rm -rf dist && vite build && wrangler deploy",
     "test": "vitest"
   },
